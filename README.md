@@ -86,6 +86,17 @@ Tested on 200 random S&P 500 and S&P 600 companies in 4 samples, 1,571 earnings 
 
 It also finds releases Yahoo is missing, like FedEx on Mar 19, 2026.
 
+## How this compares
+
+I built this because I couldn't find a free tool that gives the time of each release, for any company, with the right 8-K picked.
+
+| Tool | What you get | What's missing |
+|---|---|---|
+| [yfinance](https://github.com/ranaroussi/yfinance) `get_earnings_dates` | Yahoo's dates and times | In the test above, Yahoo was wrong 6 times and missed some releases, like FedEx on Mar 19, 2026. |
+| [stocks-earnings-dates](https://pypi.org/project/stocks-earnings-dates/) | Dates from SEC 8-Ks for the S&P 500 and the top 100 Nasdaq stocks | No time of day. The data is a bundled file that isn't updated automatically. It keeps the first Item 2.02 filing in a 60-day window, which can be a preliminary release or a date announcement. |
+| [edgartools](https://edgartools.readthedocs.io/en/latest/eightk-filings/) | Reads one 8-K at a time, including Item 2.02 and its press release | No history per quarter, and no pick of the real release when a company files several 2.02s. |
+| Paid data APIs | Release times, on paid plans | [API Ninjas](https://api-ninjas.com/apis/earningscalendar), for one, keeps its SEC 8-K times on its Business tier. |
+
 ## Limits
 
 - US companies that file 8-K, 10-Q and 10-K. Foreign companies that file 6-K and 20-F aren't covered.
