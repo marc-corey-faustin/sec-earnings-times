@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sec-earnings-times"
+version = "0.1.0"
+description = "Historical earnings release times and reaction days from SEC filings"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Marc-Corey Faustin" }]
+dependencies = [
+    "pandas>=2.0",
+    "requests>=2.28",
+    "lxml>=4.9",
+    "pandas_market_calendars>=4.4",
+]
+keywords = ["earnings", "SEC", "EDGAR", "8-K", "backtesting"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

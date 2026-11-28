@@ -1,0 +1,52 @@
+{
+"0": {
+"cik_str": 320193,
+"ticker": "AAPL",
+"title": "Apple Inc."
+},
+"7": {
+"cik_str": 1318605,
+"ticker": "TSLA",
+"title": "Tesla, Inc."
+},
+"8": {
+"cik_str": 1067983,
+"ticker": "BRK-B",
+"title": "BERKSHIRE HATHAWAY INC"
+},
+"66": {
+"cik_str": 77476,
+"ticker": "PEP",
+"title": "PEPSICO INC"
+},
+"85": {
+"cik_str": 315189,
+"ticker": "DE",
+"title": "DEERE & CO"
+},
+"234": {
+"cik_str": 1048911,
+"ticker": "FDX",
+"title": "FEDEX CORP"
+},
+"536": {
+"cik_str": 1415404,
+"ticker": "ECHO",
+"title": "EchoStar CORP"
+},
+"590": {
+"cik_str": 857005,
+"ticker": "PTC",
+"title": "PTC INC."
+},
+"2509": {
+"cik_str": 1046025,
+"ticker": "HFWA",
+"title": "HERITAGE FINANCIAL CORP /WA/"
+},
+"7724": {
+"cik_str": 887733,
+"ticker": "CENTA",
+"title": "CENTRAL GARDEN & PET CO"
+}
+}
