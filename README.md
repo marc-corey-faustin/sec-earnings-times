@@ -115,3 +115,7 @@ pytest
 ## License
 
 MIT
+
+## How this was built
+
+Built with Claude, Anthropic's AI.
