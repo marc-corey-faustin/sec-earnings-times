@@ -20,7 +20,7 @@ print(df.drop(columns="url").tail(2))
 ## Install
 
 ```
-pip install git+https://github.com/marc-corey-faustin/sec-earnings-times
+pip install sec-earnings-times
 ```
 
 ## Your name and email
